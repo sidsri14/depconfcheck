@@ -1,0 +1,32 @@
+{
+  "name": "depconfcheck",
+  "version": "0.1.0",
+  "description": "Audit npm manifests and .npmrc text for dependency-confusion shapes",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "depconfcheck": "bin/depconfcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dependency-confusion",
+    "npm",
+    "supply-chain",
+    "publishConfig",
+    "security",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
